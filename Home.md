@@ -1,4 +1,3 @@
-# Welcome to the Language Lock Wiki!
 ### What does this project aim to do?
 1. #### Create a lightweight Spaced Repetition Scheduler API
 + One of the main goals of this project is to create a well-tested spaced repetition API that is easy to use and customize. This means anyone, regardless of the platform, should be able to easily include and use this API in their own educational apps. However, for the time being we are focused on developing a native Android API before expanding support to other platforms.
